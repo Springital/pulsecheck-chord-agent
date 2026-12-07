@@ -1,0 +1,14 @@
+name = "pulsecheck-chord-mcp"
+main = "src/worker.ts"
+compatibility_date = "2025-05-01"
+
+[vars]
+CLINIC_NAME = "PulseCheck Diagnostics"
+HOLD_MINUTES = "15"
+
+[[kv_namespaces]]
+binding = "BOOKINGS_KV"
+id = "1525a5fe42d940eda63dc72af8b4cfa8"
+# Set secrets via:
+#   npx wrangler secret put PAYSTACK_SECRET_KEY
+#   npx wrangler secret put MCP_AUTH_TOKEN
